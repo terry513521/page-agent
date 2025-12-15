@@ -13,9 +13,7 @@
 		}
 	},
 	"files": [
-		"dist/",
-		"README.md",
-		"LICENSE"
+		"dist/"
 	],
 	"description": "Page controller for page-agent - DOM operations and element interactions",
 	"keywords": [
