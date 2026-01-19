@@ -10,6 +10,7 @@
             //
             "@page-agent/llms": ["../llms/src/index.ts"],
             "@page-agent/page-controller": ["../page-controller/src/PageController.ts"],
+            "@page-agent/core": ["../core/src/PageAgentCore.ts"],
             "@page-agent/ui": ["../ui/src/index.ts"]
         }
     },
@@ -19,6 +20,7 @@
         //
         { "path": "../llms" },
         { "path": "../page-controller" },
+        { "path": "../core" },
         { "path": "../ui" }
     ]
 }
